@@ -1,0 +1,2688 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+  <Meta name="ExplicitAutoJoints">true</Meta>
+  <External>null</External>
+  <External>nil</External>
+  <Item class="Model" referent="RBXC064928F06F246939CBFD5DDF842E68F">
+    <Properties>
+      <token name="LevelOfDetail">0</token>
+      <CoordinateFrame name="ModelMeshCFrame">
+        <X>7.87055397</X>
+        <Y>1.99999523</Y>
+        <Z>-2.2753973</Z>
+        <R00>1.00004578</R00>
+        <R01>-1.46647112e-17</R01>
+        <R02>-1.39704603e-09</R02>
+        <R10>-1.51703866e-17</R10>
+        <R11>1</R11>
+        <R12>-4.71522149e-18</R12>
+        <R20>1.39704603e-09</R20>
+        <R21>-4.55846332e-18</R21>
+        <R22>1.00004578</R22>
+      </CoordinateFrame>
+      <SharedString name="ModelMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <Vector3 name="ModelMeshSize">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <token name="ModelStreamingMode">0</token>
+      <bool name="NeedsPivotMigration">false</bool>
+      <Ref name="PrimaryPart">RBX11A617F930A648F8811324CB980DC3BD</Ref>
+      <float name="ScaleFactor">1</float>
+      <SharedString name="SlimHash">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <OptionalCoordinateFrame name="WorldPivotData">
+        <CFrame>
+          <X>-76.9994049</X>
+          <Y>4.50001144</Y>
+          <Z>13.5024395</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>-0.00122012035</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0.00122012035</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CFrame>
+      </OptionalCoordinateFrame>
+      <BinaryString name="AttributesSerialize">
+      </BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <string name="Name">Mage</string>
+      <int64 name="SourceAssetId">3525743062</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+    </Properties>
+    <Item class="Part" referent="RBX11A617F930A648F8811324CB980DC3BD">
+      <Properties>
+        <token name="shape">1</token>
+        <token name="formFactorRaw">0</token>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">4</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-76.9994049</X>
+          <Y>4.50001144</Y>
+          <Z>13.5024395</Z>
+          <R00>1.00000012</R00>
+          <R01>-5.05668588e-19</R01>
+          <R02>-0.00122012047</R02>
+          <R10>-5.05859615e-19</R10>
+          <R11>1</R11>
+          <R12>-1.56560475e-19</R12>
+          <R20>0.00122012047</R20>
+          <R21>-1.57177681e-19</R21>
+          <R22>1.00000012</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">true</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">true</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4294898619</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">false</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized">
+        </string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">0</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>2</X>
+          <Y>1</Y>
+          <Z>1</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize">
+        </BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="Name">Head</string>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      </Properties>
+      <Item class="SpecialMesh" referent="RBXA5E400224EF848069173866F74B0ADCA">
+        <Properties>
+          <token name="MeshType">0</token>
+          <Content name="MeshId">
+            <null>
+            </null>
+          </Content>
+          <Content name="TextureId">
+            <null>
+            </null>
+          </Content>
+          <Vector3 name="Offset">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+          </Vector3>
+          <Vector3 name="Scale">
+            <X>1.25</X>
+            <Y>1.25</Y>
+            <Z>1.25</Z>
+          </Vector3>
+          <Vector3 name="VertexColor">
+            <X>1</X>
+            <Y>1</Y>
+            <Z>1</Z>
+          </Vector3>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Mesh</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX35E44E76113F46F2AA9E6F5AC780FCA6">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0.600000024</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">HairAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX3C758AF12559430C961E59F4B4A91A71">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0.600000024</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">HatAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX388D526B613F4A7CB601F3E5966356F4">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>-0.600000024</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">FaceFrontAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX4A41D657F3D3482A851212459680FE17">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">FaceCenterAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBX0ED643E19330472ABC3551CED3F0D481">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">false</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">150</float>
+          <float name="RollOffMinDistance">5</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <Content name="SoundId">
+            <url>rbxasset://sounds/action_get_up.mp3</url>
+          </Content>
+          <double name="TimePosition">0</double>
+          <float name="Volume">0.649999976</float>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">GettingUp</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBX3B8E2F8E54DE4DEEB609EBD4A8B20B66">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">false</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">150</float>
+          <float name="RollOffMinDistance">5</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <Content name="SoundId">
+            <url>rbxasset://sounds/uuhhh.mp3</url>
+          </Content>
+          <double name="TimePosition">0</double>
+          <float name="Volume">0.649999976</float>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Died</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBX81146B7D7A7947DAAF91452F56DAEE1C">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">true</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">150</float>
+          <float name="RollOffMinDistance">5</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <Content name="SoundId">
+            <url>rbxasset://sounds/action_falling.mp3</url>
+          </Content>
+          <double name="TimePosition">1.3783973451563724666</double>
+          <float name="Volume">0</float>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">FreeFalling</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBX2631C83E82474DCABD403E7A0B27920A">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">false</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">150</float>
+          <float name="RollOffMinDistance">5</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <Content name="SoundId">
+            <url>rbxasset://sounds/action_jump.mp3</url>
+          </Content>
+          <double name="TimePosition">0</double>
+          <float name="Volume">0.649999976</float>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Jumping</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBXF1FD4E0A5F924E7D82D804588498BE03">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">false</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">150</float>
+          <float name="RollOffMinDistance">5</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <Content name="SoundId">
+            <url>rbxasset://sounds/action_jump_land.mp3</url>
+          </Content>
+          <double name="TimePosition">0</double>
+          <float name="Volume">0.649999976</float>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Landing</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBX996DF807F462461E88BC30B986DBD90E">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">false</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">150</float>
+          <float name="RollOffMinDistance">5</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <Content name="SoundId">
+            <url>rbxasset://sounds/impact_water.mp3</url>
+          </Content>
+          <double name="TimePosition">0</double>
+          <float name="Volume">0.649999976</float>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Splash</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBX64CC1768E3EF4ADEAEC42BACEF8E1650">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">true</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1.85000002</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">150</float>
+          <float name="RollOffMinDistance">5</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <Content name="SoundId">
+            <url>rbxasset://sounds/action_footsteps_plastic.mp3</url>
+          </Content>
+          <double name="TimePosition">0</double>
+          <float name="Volume">0.649999976</float>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Running</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBXCD4A2F1B8C804B67AF9E0CD904A1FB9B">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">true</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1.60000002</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">150</float>
+          <float name="RollOffMinDistance">5</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <Content name="SoundId">
+            <url>rbxasset://sounds/action_swim.mp3</url>
+          </Content>
+          <double name="TimePosition">0</double>
+          <float name="Volume">0.649999976</float>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Swimming</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBX99B34DC4F6AC410D8B9B76B97733C78B">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">true</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">150</float>
+          <float name="RollOffMinDistance">5</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <Content name="SoundId">
+            <url>rbxasset://sounds/action_footsteps_plastic.mp3</url>
+          </Content>
+          <double name="TimePosition">0</double>
+          <float name="Volume">0.649999976</float>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Climbing</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Decal" referent="RBXC29B13DF56B64B5EA8F585001DCB0CF1">
+        <Properties>
+          <bool name="AutoLocalize">true</bool>
+          <Color3 name="Color3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="MetalnessMap">
+            <null>
+            </null>
+          </Content>
+          <Content name="NormalMap">
+            <null>
+            </null>
+          </Content>
+          <float name="Rotation">0</float>
+          <Content name="RoughnessMap">
+            <null>
+            </null>
+          </Content>
+          <Content name="Texture">
+            <url>rbxassetid://66329462</url>
+          </Content>
+          <Content name="TexturePack">
+            <null>
+            </null>
+          </Content>
+          <string name="TexturePackMetadata">
+          </string>
+          <float name="Transparency">0</float>
+          <Vector2 name="UVOffset">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <Vector2 name="UVScale">
+            <X>1</X>
+            <Y>1</Y>
+          </Vector2>
+          <int name="ZIndex">1</int>
+          <token name="Face">5</token>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">face</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Snap" referent="RBX9E688A2835BC45E785E12ED881E61911">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>-0.5</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>-1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>-0.10206604</X>
+            <Y>1.00000381</Y>
+            <Z>-0.717773438</Z>
+            <R00>-0.999999344</R00>
+            <R01>0.00122013956</R01>
+            <R02>6.20992578e-05</R02>
+            <R10>-6.20991341e-05</R10>
+            <R11>1.41448538e-07</R11>
+            <R12>-1</R12>
+            <R20>-0.00122013956</R20>
+            <R21>-0.999999285</R21>
+            <R22>-6.56788259e-08</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBX11A617F930A648F8811324CB980DC3BD</Ref>
+          <Ref name="Part1">null</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Snap" referent="RBXDF3F6457784F44188F907E77788F85AE">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>-0.5</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>-1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>-1.39793396</X>
+            <Y>0.999767303</Y>
+            <Z>0.718017578</Z>
+            <R00>0.999999285</R00>
+            <R01>-0.0012200654</R01>
+            <R02>-6.20992723e-05</R02>
+            <R10>-6.22857333e-05</R10>
+            <R11>-0.000152786946</R11>
+            <R12>-1</R12>
+            <R20>0.00122005586</R20>
+            <R21>0.999999285</R21>
+            <R22>-0.00015286282</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBX11A617F930A648F8811324CB980DC3BD</Ref>
+          <Ref name="Part1">null</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Snap" referent="RBXDC5A0DBBEB754B45B0FEE3E061BC4C47">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>-0.5</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>-1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>-1.52587891e-05</X>
+            <Y>1.00000763</Y>
+            <Z>0</Z>
+            <R00>1.00000012</R00>
+            <R01>5.56465238e-08</R01>
+            <R02>9.96049287e-09</R02>
+            <R10>9.96049643e-09</R10>
+            <R11>-1.41261394e-08</R11>
+            <R12>-1</R12>
+            <R20>-5.56465238e-08</R20>
+            <R21>1.00000012</R21>
+            <R22>-1.41261349e-08</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBX11A617F930A648F8811324CB980DC3BD</Ref>
+          <Ref name="Part1">RBXDA464853E86444AAB75610832E94BF02</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="WeldConstraint" referent="RBXFB0670856C5F4F90A351EC84F7DE14CA">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>0.5</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0</X>
+            <Y>0.340000004</Y>
+            <Z>0.25</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBX11A617F930A648F8811324CB980DC3BD</Ref>
+          <Ref name="Part1">RBXD6566F3463534467BB74EDE91ECDF8B5</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">HeadWeld</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBXDA464853E86444AAB75610832E94BF02">
+      <Properties>
+        <token name="shape">1</token>
+        <token name="formFactorRaw">0</token>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">4</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-76.9993896</X>
+          <Y>3.00000381</Y>
+          <Z>13.5024395</Z>
+          <R00>1.00000012</R00>
+          <R01>9.97773242e-09</R01>
+          <R02>-0.00122017611</R02>
+          <R10>-9.96049287e-09</R10>
+          <R11>1</R11>
+          <R12>1.41261349e-08</R12>
+          <R20>0.00122017611</R20>
+          <R21>-1.41139864e-08</R21>
+          <R22>1.00000012</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">true</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">true</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4294898619</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">0</float>
+        <float name="LeftParamB">0</float>
+        <token name="LeftSurface">2</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">false</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized">
+        </string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">0</float>
+        <float name="RightParamB">0</float>
+        <token name="RightSurface">2</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">3</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">0</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>2</X>
+          <Y>2</Y>
+          <Z>1</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize">
+        </BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="Name">Torso</string>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      </Properties>
+      <Item class="Attachment" referent="RBX4A0616B2366242409E7B34466CE2F8F0">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>1</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">NeckAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX500C792EBE234B39A1623B93A40B3E25">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>-0.5</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">BodyFrontAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX30E4AC362AA647639FC9BF1B8C75F901">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0.5</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">BodyBackAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX40FE8FD67C82413585E2C8FFB1A75A38">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>-1</X>
+            <Y>1</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">LeftCollarAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBXC89C6235FC6B43358479A63721D29FBD">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>1</X>
+            <Y>1</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">RightCollarAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX408B9F316C314423BD6427284481D10B">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>-1</Y>
+            <Z>-0.5</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">WaistFrontAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX4597E47C1DC544439A4C909366770A84">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>-1</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">WaistCenterAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX7C2262AC95584936840424F99D463D7E">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>-1</Y>
+            <Z>0.5</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">WaistBackAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Snap" referent="RBX1F763531D4304B7BBA8AEDF7AEFEE691">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>1</Y>
+            <Z>0</Z>
+            <R00>-1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>-0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>-0.102081299</X>
+            <Y>-0.499996185</Y>
+            <Z>-0.717651367</Z>
+            <R00>0.999999285</R00>
+            <R01>0.00122016505</R01>
+            <R02>-1.8141364e-08</R02>
+            <R10>1.81509634e-08</R10>
+            <R11>-7.85678367e-09</R11>
+            <R12>1</R12>
+            <R20>0.00122016517</R20>
+            <R21>-0.999999285</R21>
+            <R22>-7.87892596e-09</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBXDA464853E86444AAB75610832E94BF02</Ref>
+          <Ref name="Part1">null</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Snap" referent="RBXD001324680A84520BEF445DBAADF6B76">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>-1</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>-1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.39805603</X>
+            <Y>0.999752045</Y>
+            <Z>-0.717651367</Z>
+            <R00>-0.999999344</R00>
+            <R01>0.00122009288</R01>
+            <R02>6.21041763e-05</R02>
+            <R10>-6.229063e-05</R10>
+            <R11>-0.000152779932</R11>
+            <R12>-1</R12>
+            <R20>-0.00122008333</R20>
+            <R21>-0.999999344</R21>
+            <R22>0.000152855806</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBXDA464853E86444AAB75610832E94BF02</Ref>
+          <Ref name="Part1">null</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Snap" referent="RBX33B3701BE93F4034977554BB40698B42">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>-1</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>-1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>-0.601928711</X>
+            <Y>0.999744415</Y>
+            <Z>-0.717651367</Z>
+            <R00>-0.999999344</R00>
+            <R01>0.00122009288</R01>
+            <R02>6.21041763e-05</R02>
+            <R10>-6.229063e-05</R10>
+            <R11>-0.000152779932</R11>
+            <R12>-1</R12>
+            <R20>-0.00122008333</R20>
+            <R21>-0.999999344</R21>
+            <R22>0.000152855806</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBXDA464853E86444AAB75610832E94BF02</Ref>
+          <Ref name="Part1">null</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Snap" referent="RBX79DA07228A0F4DBE8D98364D0191970F">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>-1</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>-1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.500030518</X>
+            <Y>0.999992371</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>2.27016503e-08</R01>
+            <R02>4.11048573e-09</R02>
+            <R10>4.11048573e-09</R10>
+            <R11>-5.73029446e-09</R11>
+            <R12>-1</R12>
+            <R20>-2.27016503e-08</R20>
+            <R21>1</R21>
+            <R22>-5.73029446e-09</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBXDA464853E86444AAB75610832E94BF02</Ref>
+          <Ref name="Part1">RBXC0A66368AD4648BCB9FF6FCAAAB23F3D</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Weld" referent="RBXE604F3945F6A49B29B4973B01E8D3228">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>1</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>0</R00>
+            <R01>0</R01>
+            <R02>1</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>-0</R12>
+            <R20>-1</R20>
+            <R21>0</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>-0.5</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>-1.1641399e-10</R00>
+            <R01>7.38324503e-28</R01>
+            <R02>1</R02>
+            <R10>5.67973352e-28</R10>
+            <R11>1</R11>
+            <R12>-7.38324552e-28</R12>
+            <R20>-1</R20>
+            <R21>5.67973304e-28</R21>
+            <R22>-1.1641399e-10</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBXDA464853E86444AAB75610832E94BF02</Ref>
+          <Ref name="Part1">RBX4D0EB6429847471CA3D8D0A09A412096</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Weld</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Weld" referent="RBX5FDA11D4D00848068CDD4AE93D9F17B4">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>-1</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>0</R00>
+            <R01>0</R01>
+            <R02>-1</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>1</R20>
+            <R21>0</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.500015259</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>0</R00>
+            <R01>5.86246912e-28</R01>
+            <R02>-1</R02>
+            <R10>-4.29136432e-28</R10>
+            <R11>1</R11>
+            <R12>5.86246912e-28</R12>
+            <R20>1</R20>
+            <R21>4.29136481e-28</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBXDA464853E86444AAB75610832E94BF02</Ref>
+          <Ref name="Part1">RBX8C0CE99CC57847CE92F0260A40ADCC95</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Weld</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Snap" referent="RBX891D326C2B124232B3203613247D2246">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>-1</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>-1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>-0.500061035</X>
+            <Y>1.00000381</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>2.27016503e-08</R01>
+            <R02>4.11048573e-09</R02>
+            <R10>4.11048573e-09</R10>
+            <R11>-5.73029446e-09</R11>
+            <R12>-1</R12>
+            <R20>-2.27016503e-08</R20>
+            <R21>1</R21>
+            <R22>-5.73029446e-09</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBXDA464853E86444AAB75610832E94BF02</Ref>
+          <Ref name="Part1">RBXFAD8193A558E46F784F300972F83234B</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX8C0CE99CC57847CE92F0260A40ADCC95">
+      <Properties>
+        <token name="shape">1</token>
+        <token name="formFactorRaw">0</token>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">4</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-78.4993896</X>
+          <Y>3.00000381</Y>
+          <Z>13.5006084</Z>
+          <R00>1.00000107</R00>
+          <R01>9.97773242e-09</R01>
+          <R02>-0.00122017739</R02>
+          <R10>-9.96050264e-09</R10>
+          <R11>1</R11>
+          <R12>1.41261483e-08</R12>
+          <R20>0.00122017739</R20>
+          <R21>-1.41139864e-08</R21>
+          <R22>1.00000107</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">true</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4294898619</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">false</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized">
+        </string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">3</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">0</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>1</X>
+          <Y>2</Y>
+          <Z>1</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize">
+        </BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="Name">Left Arm</string>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      </Properties>
+      <Item class="Attachment" referent="RBX9413734639484DDF9109FB5D4C7DC7AF">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0.5</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">LeftShoulderAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Snap" referent="RBXEE5104A721FD4E9D916C14AEAE84B86C">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>1</Y>
+            <Z>0</Z>
+            <R00>-1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>-0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>1.39788818</X>
+            <Y>-0.499996185</Y>
+            <Z>-0.715820312</Z>
+            <R00>0.999999285</R00>
+            <R01>0.00122016505</R01>
+            <R02>-1.81413675e-08</R02>
+            <R10>1.8150967e-08</R10>
+            <R11>-7.85678367e-09</R11>
+            <R12>1</R12>
+            <R20>0.00122016517</R20>
+            <R21>-0.999999285</R21>
+            <R22>-7.87892596e-09</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBX8C0CE99CC57847CE92F0260A40ADCC95</Ref>
+          <Ref name="Part1">null</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Snap" referent="RBX9AD7A531ACF74EE39E0EC7452A633857">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>-1</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>-1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.898040771</X>
+            <Y>0.999839783</Y>
+            <Z>-0.715820312</Z>
+            <R00>-0.999999344</R00>
+            <R01>0.00122009288</R01>
+            <R02>6.2104169e-05</R02>
+            <R10>-6.22906227e-05</R10>
+            <R11>-0.000152779932</R11>
+            <R12>-1</R12>
+            <R20>-0.00122008333</R20>
+            <R21>-0.999999344</R21>
+            <R22>0.000152855806</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBX8C0CE99CC57847CE92F0260A40ADCC95</Ref>
+          <Ref name="Part1">null</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Weld" referent="RBXDE8401B1498B4E589C6781E2B3D2207B">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0.5</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>0</R00>
+            <R01>0</R01>
+            <R02>1</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>-0</R12>
+            <R20>-1</R20>
+            <R21>0</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>-1</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>0</R00>
+            <R01>5.51956115e-29</R01>
+            <R02>1.00000095</R02>
+            <R10>3.78653235e-29</R10>
+            <R11>1</R11>
+            <R12>5.52202634e-29</R12>
+            <R20>-1.00000095</R20>
+            <R21>-3.78653235e-29</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBX8C0CE99CC57847CE92F0260A40ADCC95</Ref>
+          <Ref name="Part1">RBXDA464853E86444AAB75610832E94BF02</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Weld</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX4D0EB6429847471CA3D8D0A09A412096">
+      <Properties>
+        <token name="shape">1</token>
+        <token name="formFactorRaw">0</token>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">4</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-75.4993896</X>
+          <Y>3.00000381</Y>
+          <Z>13.5042706</Z>
+          <R00>1.00000334</R00>
+          <R01>9.97773242e-09</R01>
+          <R02>-0.0012201803</R02>
+          <R10>-9.96052574e-09</R10>
+          <R11>1</R11>
+          <R12>1.4126182e-08</R12>
+          <R20>0.0012201803</R20>
+          <R21>-1.41139864e-08</R21>
+          <R22>1.00000334</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">true</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4294898619</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">false</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized">
+        </string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">3</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">0</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>1</X>
+          <Y>2</Y>
+          <Z>1</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize">
+        </BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="Name">Right Arm</string>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      </Properties>
+      <Item class="Attachment" referent="RBX03D3B30AB0754C119BC7F5AEE7D2804B">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0.5</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">RightShoulderAttachment</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Weld" referent="RBX580581372A2A40D48A209BD6FFC8B983">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>-0.5</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>0</R00>
+            <R01>0</R01>
+            <R02>-1</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>1</R20>
+            <R21>0</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>1</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>-1.16415322e-10</R00>
+            <R01>2.32442796e-28</R01>
+            <R02>-1.00000334</R02>
+            <R10>-1.38839519e-28</R10>
+            <R11>1</R11>
+            <R12>-2.06656905e-28</R12>
+            <R20>1.00000334</R20>
+            <R21>-1.76704843e-28</R21>
+            <R22>-1.16415322e-10</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBX4D0EB6429847471CA3D8D0A09A412096</Ref>
+          <Ref name="Part1">RBXDA464853E86444AAB75610832E94BF02</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Weld</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBXC0A66368AD4648BCB9FF6FCAAAB23F3D">
+      <Properties>
+        <token name="shape">1</token>
+        <token name="formFactorRaw">0</token>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-77.4994202</X>
+          <Y>1.00001121</Y>
+          <Z>13.5018291</Z>
+          <R00>1.00000012</R00>
+          <R01>1.40952094e-08</R01>
+          <R02>-0.00122019881</R02>
+          <R10>-1.4070979e-08</R10>
+          <R11>1</R11>
+          <R12>1.98564294e-08</R12>
+          <R20>0.00122019881</R20>
+          <R21>-1.98392662e-08</R21>
+          <R22>1.00000012</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">true</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4294898619</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">false</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized">
+        </string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">3</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">0</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>1</X>
+          <Y>2</Y>
+          <Z>1</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize">
+        </BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="Name">Left Leg</string>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      </Properties>
+      <Item class="Snap" referent="RBX236F224DD7C5404F94317F61DC1FF999">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>1</Y>
+            <Z>0</Z>
+            <R00>-1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>-0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.398071289</X>
+            <Y>-0.999961853</Y>
+            <Z>-0.717163086</Z>
+            <R00>0.999999344</R00>
+            <R01>0.0012201732</R01>
+            <R02>-6.21053114e-05</R02>
+            <R10>6.21051804e-05</R10>
+            <R11>1.49976202e-07</R11>
+            <R12>1</R12>
+            <R20>0.0012201732</R20>
+            <R21>-0.999999285</R21>
+            <R22>7.41970183e-08</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBXC0A66368AD4648BCB9FF6FCAAAB23F3D</Ref>
+          <Ref name="Part1">null</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBXFAD8193A558E46F784F300972F83234B">
+      <Properties>
+        <token name="shape">1</token>
+        <token name="formFactorRaw">0</token>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-76.4993286</X>
+          <Y>0.999999762</Y>
+          <Z>13.5030508</Z>
+          <R00>1.00000012</R00>
+          <R01>1.40952094e-08</R01>
+          <R02>-0.00122019881</R02>
+          <R10>-1.4070979e-08</R10>
+          <R11>1</R11>
+          <R12>1.98564294e-08</R12>
+          <R20>0.00122019881</R20>
+          <R21>-1.98392662e-08</R21>
+          <R22>1.00000012</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">true</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4294898619</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">false</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized">
+        </string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">3</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">0</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>1</X>
+          <Y>2</Y>
+          <Z>1</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize">
+        </BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="Name">Right Leg</string>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      </Properties>
+      <Item class="Snap" referent="RBX6FF3009D6D864AB48245A855DF69AD74">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>1</Y>
+            <Z>0</Z>
+            <R00>-1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>-0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>-0.602035522</X>
+            <Y>-1.00003815</Y>
+            <Z>-0.718383789</Z>
+            <R00>0.999999344</R00>
+            <R01>0.0012201732</R01>
+            <R02>-6.21053114e-05</R02>
+            <R10>6.21051804e-05</R10>
+            <R11>1.49976202e-07</R11>
+            <R12>1</R12>
+            <R20>0.0012201732</R20>
+            <R21>-0.999999285</R21>
+            <R22>7.41970183e-08</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBXFAD8193A558E46F784F300972F83234B</Ref>
+          <Ref name="Part1">null</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+      <Item class="Snap" referent="RBX66C16D5E3B5B407AAFA72F641E6D8155">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>1</Y>
+            <Z>0</Z>
+            <R00>-1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>1</R12>
+            <R20>0</R20>
+            <R21>1</R21>
+            <R22>-0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>-0.897964478</X>
+            <Y>-1.00027466</Y>
+            <Z>0.718261719</Z>
+            <R00>-0.999999285</R00>
+            <R01>-0.00122009905</R01>
+            <R02>6.21053332e-05</R02>
+            <R10>6.22917869e-05</R10>
+            <R11>-0.000152778419</R11>
+            <R12>1</R12>
+            <R20>-0.0012200895</R20>
+            <R21>0.999999285</R21>
+            <R22>0.000152854322</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBXFAD8193A558E46F784F300972F83234B</Ref>
+          <Ref name="Part1">null</Ref>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Snap</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Humanoid" referent="RBX5E49D97FDA2045A0BD8B8AAB09BC9677">
+      <Properties>
+        <bool name="AutoJumpEnabled">true</bool>
+        <bool name="AutoRotate">true</bool>
+        <bool name="AutomaticScalingEnabled">true</bool>
+        <bool name="BreakJointsOnDeath">true</bool>
+        <token name="CollisionType">0</token>
+        <token name="DisplayDistanceType">2</token>
+        <string name="DisplayName">
+        </string>
+        <bool name="EvaluateStateMachine">true</bool>
+        <float name="HealthDisplayDistance">100</float>
+        <token name="HealthDisplayType">0</token>
+        <float name="Health_XML">100</float>
+        <float name="HipHeight">0</float>
+        <Vector3 name="InternalBodyScale">
+          <X>1</X>
+          <Y>1</Y>
+          <Z>1</Z>
+        </Vector3>
+        <float name="InternalHeadScale">1</float>
+        <float name="JumpHeight">7.19999981</float>
+        <float name="JumpPower">50</float>
+        <float name="MaxHealth">100</float>
+        <float name="MaxSlopeAngle">89</float>
+        <float name="NameDisplayDistance">100</float>
+        <token name="NameOcclusion">2</token>
+        <bool name="RequiresNeck">true</bool>
+        <token name="RigType">0</token>
+        <bool name="UseJumpPower">true</bool>
+        <float name="WalkSpeed">16</float>
+        <BinaryString name="AttributesSerialize">
+        </BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="Name">Humanoid</string>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      </Properties>
+      <Item class="Animator" referent="RBXE8E47E66CAF440ADA5CB1C4799836444">
+        <Properties>
+          <bool name="PreferLodEnabled">true</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Animator</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Pants" referent="RBX47B9DD5B8273416A929A1A580ED06BCD">
+      <Properties>
+        <Content name="PantsTemplate">
+          <url>http://www.roblox.com/asset/?id=3373243453</url>
+        </Content>
+        <Color3 name="Color3">
+          <R>1</R>
+          <G>1</G>
+          <B>1</B>
+        </Color3>
+        <BinaryString name="AttributesSerialize">
+        </BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="Name">Pants</string>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      </Properties>
+    </Item>
+    <Item class="Accessory" referent="RBXE817EEB3C1A040ACBD49F58C913EEE2A">
+      <Properties>
+        <token name="AccessoryType">0</token>
+        <CoordinateFrame name="AttachmentPoint">
+          <X>0</X>
+          <Y>1.60000002</Y>
+          <Z>0.400000006</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <BinaryString name="AttributesSerialize">
+        </BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="Name">WizardBeard</string>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      </Properties>
+      <Item class="Part" referent="RBX21F66B2EE66240E5B63E40F6A9586659">
+        <Properties>
+          <token name="shape">1</token>
+          <token name="formFactorRaw">0</token>
+          <bool name="Anchored">true</bool>
+          <bool name="AudioCanCollide">true</bool>
+          <float name="BackParamA">-0.5</float>
+          <float name="BackParamB">0.5</float>
+          <token name="BackSurface">0</token>
+          <token name="BackSurfaceInput">0</token>
+          <float name="BottomParamA">-0.5</float>
+          <float name="BottomParamB">0.5</float>
+          <token name="BottomSurface">0</token>
+          <token name="BottomSurfaceInput">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-76.9929199</X>
+            <Y>2.90901566</Y>
+            <Z>13.5106182</Z>
+            <R00>1.00000012</R00>
+            <R01>-7.87137644e-09</R01>
+            <R02>-0.00122012047</R02>
+            <R10>7.87137555e-09</R10>
+            <R11>1</R11>
+            <R12>4.14285641e-16</R12>
+            <R20>0.00122012047</R20>
+            <R21>-9.60444137e-12</R21>
+            <R22>1.00000012</R22>
+          </CoordinateFrame>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanQuery">true</bool>
+          <bool name="CanTouch">true</bool>
+          <bool name="CastShadow">true</bool>
+          <string name="CollisionGroup">Default</string>
+          <int name="CollisionGroupId">0</int>
+          <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+          <PhysicalProperties name="CustomPhysicalProperties">
+            <CustomPhysics>false</CustomPhysics>
+          </PhysicalProperties>
+          <bool name="EnableFluidForces">true</bool>
+          <float name="FrontParamA">-0.5</float>
+          <float name="FrontParamB">0.5</float>
+          <token name="FrontSurface">0</token>
+          <token name="FrontSurfaceInput">0</token>
+          <float name="LeftParamA">-0.5</float>
+          <float name="LeftParamB">0.5</float>
+          <token name="LeftSurface">0</token>
+          <token name="LeftSurfaceInput">0</token>
+          <bool name="Locked">false</bool>
+          <bool name="Massless">false</bool>
+          <token name="Material">256</token>
+          <string name="MaterialVariantSerialized">
+          </string>
+          <CoordinateFrame name="PivotOffset">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <float name="Reflectance">0</float>
+          <float name="RightParamA">-0.5</float>
+          <float name="RightParamB">0.5</float>
+          <token name="RightSurface">0</token>
+          <token name="RightSurfaceInput">0</token>
+          <int name="RootPriority">0</int>
+          <Vector3 name="RotVelocity">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+          </Vector3>
+          <float name="TopParamA">-0.5</float>
+          <float name="TopParamB">0.5</float>
+          <token name="TopSurface">0</token>
+          <token name="TopSurfaceInput">0</token>
+          <float name="Transparency">0</float>
+          <Vector3 name="Velocity">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+          </Vector3>
+          <Vector3 name="size">
+            <X>1.24999964</X>
+            <Y>1.1500001</Y>
+            <Z>1.24000001</Z>
+          </Vector3>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Handle</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+        <Item class="SpecialMesh" referent="RBX798BD214E17341D0B94BE0C60E0AC2D3">
+          <Properties>
+            <token name="MeshType">5</token>
+            <Content name="MeshId">
+              <url>rbxassetid://15856449</url>
+            </Content>
+            <Content name="TextureId">
+              <url>rbxassetid://15856443</url>
+            </Content>
+            <Vector3 name="Offset">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+            </Vector3>
+            <Vector3 name="Scale">
+              <X>1</X>
+              <Y>1</Y>
+              <Z>1</Z>
+            </Vector3>
+            <Vector3 name="VertexColor">
+              <X>1</X>
+              <Y>1</Y>
+              <Z>1</Z>
+            </Vector3>
+            <BinaryString name="AttributesSerialize">
+            </BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <string name="Name">Mesh</string>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          </Properties>
+        </Item>
+        <Item class="Attachment" referent="RBX5BA21BDF050840E28A9FD90A0F3EE51B">
+          <Properties>
+            <CoordinateFrame name="CFrame">
+              <X>3.93538357e-09</X>
+              <Y>1.0999999</Y>
+              <Z>-0.200272292</Z>
+              <R00>1</R00>
+              <R01>7.87137555e-09</R01>
+              <R02>-3.26223034e-24</R02>
+              <R10>-7.87137555e-09</R10>
+              <R11>1</R11>
+              <R12>-4.1444221e-16</R12>
+              <R20>0</R20>
+              <R21>4.1444221e-16</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Visible">false</bool>
+            <BinaryString name="AttributesSerialize">
+            </BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <string name="Name">FaceFrontAttachment</string>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          </Properties>
+        </Item>
+        <Item class="Weld" referent="RBXCFBFD8A0800B4702B52E87CC0D2374F4">
+          <Properties>
+            <CoordinateFrame name="C0">
+              <X>3.93538357e-09</X>
+              <Y>1.0999999</Y>
+              <Z>-0.200272292</Z>
+              <R00>1</R00>
+              <R01>7.87137555e-09</R01>
+              <R02>-3.26223034e-24</R02>
+              <R10>-7.87137555e-09</R10>
+              <R11>1</R11>
+              <R12>-4.1444221e-16</R12>
+              <R20>0</R20>
+              <R21>4.1444221e-16</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <CoordinateFrame name="C1">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>-0.600000024</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Enabled">true</bool>
+            <Ref name="Part0">RBX21F66B2EE66240E5B63E40F6A9586659</Ref>
+            <Ref name="Part1">RBX11A617F930A648F8811324CB980DC3BD</Ref>
+            <BinaryString name="AttributesSerialize">
+            </BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <string name="Name">AccessoryWeld</string>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Camera" referent="RBX3B29E81228424CDC8E048786908AD76F">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0.423056543</X>
+            <Y>2.51591587</Y>
+            <Z>1.95865667</Z>
+            <R00>0.892816424</R00>
+            <R01>0.163787782</R01>
+            <R02>-0.419586033</R02>
+            <R10>-1.49011612e-08</R10>
+            <R11>0.931542397</R11>
+            <R12>0.363632798</R12>
+            <R20>0.450420767</R20>
+            <R21>-0.324657321</R21>
+            <R22>0.831696332</R22>
+          </CoordinateFrame>
+          <Ref name="CameraSubject">null</Ref>
+          <token name="CameraType">0</token>
+          <float name="FieldOfView">70</float>
+          <token name="FieldOfViewMode">0</token>
+          <CoordinateFrame name="Focus">
+            <X>1.26222861</X>
+            <Y>1.78865027</Y>
+            <Z>0.295264006</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="HeadLocked">true</bool>
+          <float name="HeadScale">1</float>
+          <bool name="VRTiltAndRollEnabled">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">ThumbnailCamera</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Accessory" referent="RBXB362FA2750F842CE8860AAAA7FA6D134">
+      <Properties>
+        <token name="AccessoryType">0</token>
+        <CoordinateFrame name="AttachmentPoint">
+          <X>0</X>
+          <Y>0.340000004</Y>
+          <Z>0.25</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <BinaryString name="AttributesSerialize">
+        </BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="Name">Fancy Wizard Hat</string>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      </Properties>
+      <Item class="Part" referent="RBXD6566F3463534467BB74EDE91ECDF8B5">
+        <Properties>
+          <token name="shape">1</token>
+          <token name="formFactorRaw">3</token>
+          <bool name="Anchored">true</bool>
+          <bool name="AudioCanCollide">true</bool>
+          <float name="BackParamA">-0.5</float>
+          <float name="BackParamB">0.5</float>
+          <token name="BackSurface">0</token>
+          <token name="BackSurfaceInput">0</token>
+          <float name="BottomParamA">-0.5</float>
+          <float name="BottomParamB">0.5</float>
+          <token name="BottomSurface">0</token>
+          <token name="BottomSurfaceInput">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-77.149765</X>
+            <Y>5.68200684</Y>
+            <Z>13.7252188</Z>
+            <R00>1.00000012</R00>
+            <R01>-5.05668588e-19</R01>
+            <R02>-0.00122012047</R02>
+            <R10>-5.05859615e-19</R10>
+            <R11>1</R11>
+            <R12>-1.56560475e-19</R12>
+            <R20>0.00122012047</R20>
+            <R21>-1.57177681e-19</R21>
+            <R22>1.00000012</R22>
+          </CoordinateFrame>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanQuery">true</bool>
+          <bool name="CanTouch">true</bool>
+          <bool name="CastShadow">true</bool>
+          <string name="CollisionGroup">Default</string>
+          <int name="CollisionGroupId">0</int>
+          <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+          <PhysicalProperties name="CustomPhysicalProperties">
+            <CustomPhysics>false</CustomPhysics>
+          </PhysicalProperties>
+          <bool name="EnableFluidForces">true</bool>
+          <float name="FrontParamA">-0.5</float>
+          <float name="FrontParamB">0.5</float>
+          <token name="FrontSurface">0</token>
+          <token name="FrontSurfaceInput">0</token>
+          <float name="LeftParamA">-0.5</float>
+          <float name="LeftParamB">0.5</float>
+          <token name="LeftSurface">0</token>
+          <token name="LeftSurfaceInput">0</token>
+          <bool name="Locked">false</bool>
+          <bool name="Massless">false</bool>
+          <token name="Material">256</token>
+          <string name="MaterialVariantSerialized">
+          </string>
+          <CoordinateFrame name="PivotOffset">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <float name="Reflectance">0</float>
+          <float name="RightParamA">-0.5</float>
+          <float name="RightParamB">0.5</float>
+          <token name="RightSurface">0</token>
+          <token name="RightSurfaceInput">0</token>
+          <int name="RootPriority">0</int>
+          <Vector3 name="RotVelocity">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+          </Vector3>
+          <float name="TopParamA">-0.5</float>
+          <float name="TopParamB">0.5</float>
+          <token name="TopSurface">0</token>
+          <token name="TopSurfaceInput">0</token>
+          <float name="Transparency">0</float>
+          <Vector3 name="Velocity">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+          </Vector3>
+          <Vector3 name="size">
+            <X>1.60002756</X>
+            <Y>0.800000012</Y>
+            <Z>1.59999776</Z>
+          </Vector3>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">Handle</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+        <Item class="SpecialMesh" referent="RBX7C0E10EDE4B243458EFF5B3440EEA760">
+          <Properties>
+            <token name="MeshType">5</token>
+            <Content name="MeshId">
+              <url>rbxassetid://2226785175</url>
+            </Content>
+            <Content name="TextureId">
+              <url>rbxassetid://2226786334</url>
+            </Content>
+            <Vector3 name="Offset">
+              <X>0.119999997</X>
+              <Y>0.159999996</Y>
+              <Z>-0.0450000018</Z>
+            </Vector3>
+            <Vector3 name="Scale">
+              <X>2.20000005</X>
+              <Y>2.20000005</Y>
+              <Z>2.20000005</Z>
+            </Vector3>
+            <Vector3 name="VertexColor">
+              <X>1</X>
+              <Y>1</Y>
+              <Z>1</Z>
+            </Vector3>
+            <BinaryString name="AttributesSerialize">
+            </BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <string name="Name">Mesh</string>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Camera" referent="RBXA5273BEC29744E39BBF4B025778FC77A">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>-3.31056142</X>
+            <Y>0.744587123</Y>
+            <Z>0.35861358</Z>
+            <R00>0.159855247</R00>
+            <R01>0.118587039</R01>
+            <R02>-0.979991615</R02>
+            <R10>-0</R10>
+            <R11>0.992758036</R11>
+            <R12>0.12013188</R12>
+            <R20>0.987140477</R20>
+            <R21>-0.0192037113</R21>
+            <R22>0.158697575</R22>
+          </CoordinateFrame>
+          <Ref name="CameraSubject">null</Ref>
+          <token name="CameraType">0</token>
+          <float name="FieldOfView">70</float>
+          <token name="FieldOfViewMode">0</token>
+          <CoordinateFrame name="Focus">
+            <X>-1.35057092</X>
+            <Y>0.504322469</Y>
+            <Z>0.0412172675</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="HeadLocked">true</bool>
+          <float name="HeadScale">1</float>
+          <bool name="VRTiltAndRollEnabled">false</bool>
+          <BinaryString name="AttributesSerialize">
+          </BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="Name">ThumbnailCamera</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="StringValue" referent="RBX7E3134753FF749248DE91ECBA97C1001">
+      <Properties>
+        <string name="Value">TG1</string>
+        <BinaryString name="AttributesSerialize">
+        </BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="Name">Duelist</string>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      </Properties>
+    </Item>
+  </Item>
+  <SharedStrings>
+    <SharedString md5="yuZpQdnvvUBOTYh1jqZ2cA==">
+    </SharedString>
+  </SharedStrings>
+</roblox>
