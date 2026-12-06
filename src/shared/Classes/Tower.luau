@@ -1,4 +1,7 @@
 --!strict
+local EnemyClass = require(script.Parent.Enemy)
+type Enemy = EnemyClass.Enemy
+
 local Tower = {}
 Tower.__index = Tower
 
@@ -18,7 +21,7 @@ function Tower.new(id: string, towerType: string, cframe: CFrame, baseCost: numb
         Income = income or 0,
         TotalSpent = baseCost,
         CFrame = cframe,
-        Priority = ((income or 0) > 0) and "None" or "First" :: TargetPriority,
+        Priority = (if (income or 0) > 0 then "None" else "First") :: TargetPriority,
         LastAttackTime = -math.huge,
         Instance = nil :: Model?,
     }, Tower)
@@ -50,10 +53,10 @@ function Tower.GetSellValue(self: Tower): number
     return math.floor(self.TotalSpent * 0.7)
 end
 
-function Tower.FindTarget(self: Tower, enemiesTable: {[string]: any}, waypoints: {Vector3}): any?
+function Tower.FindTarget(self: Tower, enemiesTable: {[string]: Enemy}, waypoints: {Vector3}): Enemy?
     if self.Priority == "None" then return nil end
 
-    local bestTarget = nil
+    local bestTarget: Enemy? = nil
     local bestValue: number? = nil
 
     for _, enemy in pairs(enemiesTable) do
@@ -89,7 +92,7 @@ function Tower.FindTarget(self: Tower, enemiesTable: {[string]: any}, waypoints:
     return bestTarget
 end
 
-function Tower.ExecuteImpact(self: Tower, primaryTarget: any, enemiesTable: {[string]: any}, waypoints: {Vector3}, currentTime: number): {string}
+function Tower.ExecuteImpact(self: Tower, primaryTarget: Enemy, enemiesTable: {[string]: Enemy}, waypoints: {Vector3}, currentTime: number): {string}
     local killedIds: {string} = {}
     local targetPos = primaryTarget:GetCurrentPosition(waypoints)
 

@@ -133,9 +133,12 @@ function TowerInspectorController:SelectTower(model: Model)
     self._selectedTowerId = model.Name
     if not self._panel or not self._titleLabel or not self._statsLabel then return end
 
-    local typeKey = model:GetAttribute("TowerType") or "Archer"
-    local level = model:GetAttribute("Level") or 1
-    local priority = model:GetAttribute("Priority") or "First"
+    local towerTypeAttribute = model:GetAttribute("TowerType")
+    local levelAttribute = model:GetAttribute("Level")
+    local priorityAttribute = model:GetAttribute("Priority")
+    local typeKey = if type(towerTypeAttribute) == "string" then towerTypeAttribute else "Archer"
+    local level = if type(levelAttribute) == "number" then levelAttribute else 1
+    local priority = if type(priorityAttribute) == "string" then priorityAttribute else "First"
     local cfg = GameConfig.Towers[typeKey]
     if not cfg then return end
 

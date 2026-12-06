@@ -9,12 +9,15 @@ local ProfileStore = require(ServerScriptService.ServerPackages.ProfileStore)
 local PlayerDataTemplate = require(ReplicatedStorage.Config.PlayerDataTemplate)
 
 type PlayerData = PlayerDataTemplate.PlayerData
+
+local PROFILE_KEY_PREFIX = "Player_"
 local PlayerProfileStore = ProfileStore.New("PlayerData_v2", PlayerDataTemplate)
+type PlayerProfile = typeof(assert(PlayerProfileStore:StartSessionAsync("", {})))
 
 local ArenaDataService = {
     Name = "ArenaDataService",
     Client = {},
-    _profiles = {} :: {[Player]: any},
+    _profiles = {} :: {[Player]: PlayerProfile},
     _lobbyPlaceId = 0,
 }
 
@@ -22,33 +25,21 @@ export type ArenaDataService = typeof(ArenaDataService)
 
 function ArenaDataService.KnitStart(self: ArenaDataService)
     local function playerAdded(player: Player)
-        local profile = nil
-        pcall(function()
-            if PlayerProfileStore.StartSessionAsync then
-                profile = PlayerProfileStore:StartSessionAsync("Player_" .. player.UserId, {
-                    Cancel = function() return player.Parent ~= Players end,
-                })
-            elseif PlayerProfileStore.LoadProfileAsync then
-                profile = PlayerProfileStore:LoadProfileAsync("Player_" .. player.UserId)
-            end
-        end)
-
-        -- Fallback seguro a Mock Profile si las APIs están apagadas en Studio
+        -- ProfileStore usa su almacén simulado cuando Studio no tiene acceso a DataStores.
+        local profile = PlayerProfileStore:StartSessionAsync(PROFILE_KEY_PREFIX .. player.UserId, {
+            Cancel = function() return player.Parent ~= Players end,
+        })
         if not profile then
-            warn("[ArenaDataService] Aviso: API de DataStores inactiva en Studio. Usando Mock Profile temporal.")
-            profile = {
-                Data = {Coins = 1000, Level = 1, UnlockedTowers = {"Archer", "Mage"}, EquippedTowers = {"Archer", "Mage"}},
-                Release = function() end,
-            }
-        else
-            if profile.AddUserId then profile:AddUserId(player.UserId) end
-            if profile.Reconcile then profile:Reconcile() end
+            warn("[ArenaDataService] No se pudo iniciar la sesión del perfil de", player.Name)
+            return
         end
+        profile:AddUserId(player.UserId)
+        profile:Reconcile()
 
         if player:IsDescendantOf(Players) then
             self._profiles[player] = profile
-        elseif profile.Release then
-            profile:Release()
+        else
+            profile:EndSession()
         end
     end
 
@@ -57,7 +48,10 @@ function ArenaDataService.KnitStart(self: ArenaDataService)
 
     Players.PlayerRemoving:Connect(function(player: Player)
         local profile = self._profiles[player]
-        if profile and profile.Release then profile:Release() end
+        if profile then
+            profile:EndSession()
+            self._profiles[player] = nil
+        end
     end)
 
     local EconomyService = Knit.GetService("EconomyService")
@@ -70,7 +64,7 @@ function ArenaDataService.KnitStart(self: ArenaDataService)
         for player, profile in pairs(self._profiles) do
             profile.Data.Coins += rewardCoins
             print(string.format("[ArenaDataService] %s ganó $%d Coins.", player.Name, rewardCoins))
-            if profile.Release then profile:Release() end
+            profile:EndSession()
             self._profiles[player] = nil
 
             if self._lobbyPlaceId > 0 then
@@ -80,9 +74,8 @@ function ArenaDataService.KnitStart(self: ArenaDataService)
     end)
 end
 
-function ArenaDataService.Client.GetEquippedLoadout(self: any, player: Player): {string}
-    local server: ArenaDataService = self.Server
-    local profile = server._profiles[player]
+function ArenaDataService.Client.GetEquippedLoadout(_client: typeof(ArenaDataService.Client), player: Player): {string}
+    local profile = ArenaDataService._profiles[player]
     if profile and profile.Data then
         return profile.Data.EquippedTowers
     end

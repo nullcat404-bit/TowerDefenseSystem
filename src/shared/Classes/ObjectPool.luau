@@ -3,30 +3,26 @@
 local ObjectPool = {}
 ObjectPool.__index = ObjectPool
 
--- // Types
-type self = {
-    _template: Instance,
-    _pool: {Instance},
-    _parent: Instance?,
-}
-export type ObjectPool = typeof(setmetatable({} :: self, ObjectPool))
+-- // Constants
+local HIDDEN_CFRAME = CFrame.new(0, 10000, 0)
 
 -- // Constructor
-function ObjectPool.new(template: Instance, initialSize: number, parent: Instance?): ObjectPool
+function ObjectPool.new(template: Instance, initialSize: number, parent: Instance?)
     assert(typeof(template) == "Instance", "ObjectPool requires a valid template Instance")
-    
-    local self = setmetatable({} :: any, ObjectPool)
-    self._template = template
-    self._pool = {}
-    self._parent = parent
+
+    local self = setmetatable({
+        _template = template,
+        _pool = {} :: {Instance},
+        _parent = parent,
+    }, ObjectPool)
 
     for _ = 1, initialSize do
         local clone = self._template:Clone()
         if clone:IsA("BasePart") then
             clone.Anchored = true
-            clone.CFrame = CFrame.new(0, 10000, 0)
+            clone.CFrame = HIDDEN_CFRAME
         elseif clone:IsA("Model") then
-            clone:PivotTo(CFrame.new(0, 10000, 0))
+            clone:PivotTo(HIDDEN_CFRAME)
         end
         clone.Parent = self._parent
         table.insert(self._pool, clone)
@@ -35,23 +31,26 @@ function ObjectPool.new(template: Instance, initialSize: number, parent: Instanc
     return self
 end
 
+export type ObjectPool = typeof(ObjectPool.new(Instance.new("Part"), 0))
+
 -- // Methods
 function ObjectPool.Get(self: ObjectPool): Instance
-    local instance = table.remove(self._pool)
-    if not instance then
-        instance = self._template:Clone()
-        instance.Parent = self._parent
+    local pooled = table.remove(self._pool)
+    if pooled then
+        return pooled
     end
-    return instance
+    local clone = self._template:Clone()
+    clone.Parent = self._parent
+    return clone
 end
 
 function ObjectPool.Return(self: ObjectPool, instance: Instance)
     if instance:IsA("BasePart") then
         instance.Anchored = true
-        instance.CFrame = CFrame.new(0, 10000, 0)
+        instance.CFrame = HIDDEN_CFRAME
         instance.AssemblyLinearVelocity = Vector3.zero
     elseif instance:IsA("Model") then
-        instance:PivotTo(CFrame.new(0, 10000, 0))
+        instance:PivotTo(HIDDEN_CFRAME)
     end
     table.insert(self._pool, instance)
 end

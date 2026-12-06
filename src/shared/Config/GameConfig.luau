@@ -1,5 +1,33 @@
 --!strict
-local GameConfig = {
+export type TowerStats = {
+    Name: string,
+    Cost: number,
+    Range: number,
+    Damage: number,
+    FireRate: number,
+    UpgradeCost: number,
+    DamageMultiplier: number,
+    RangeMultiplier: number,
+    SplashRadius: number?,
+    SlowMultiplier: number?,
+    SlowDuration: number?,
+    Income: number?,
+}
+
+export type EnemyStats = {
+    Name: string,
+    Health: number,
+    Speed: number,
+    Reward: number,
+    Damage: number,
+}
+
+local GameConfig: {
+    StartingCash: number,
+    BaseHealth: number,
+    Towers: { [string]: TowerStats },
+    Enemies: { [string]: EnemyStats },
+} = {
     StartingCash = 650,
     BaseHealth = 100,
     
@@ -68,4 +96,4 @@ local GameConfig = {
     },
 }
 
-return GameConfig
+return table.freeze(GameConfig)

@@ -42,19 +42,18 @@ function WaveService._getWaveRoster(self: WaveService, waveNum: number): {string
     return roster
 end
 
-function WaveService.Client.RequestStartWave(self: any, player: Player): boolean
-    local server: WaveService = self.Server
-    if server._inWave or server._wave >= MAX_WAVES then return false end
+function WaveService.Client.RequestStartWave(_client: typeof(WaveService.Client), player: Player): boolean
+    if WaveService._inWave or WaveService._wave >= MAX_WAVES then return false end
     
-    server._inWave = true
-    server._wave += 1
-    self.WaveUpdated:FireAll(server._wave, server._inWave)
-    server.ServerWaveUpdated:Fire(server._wave, server._inWave)
+    WaveService._inWave = true
+    WaveService._wave += 1
+    WaveService.Client.WaveUpdated:FireAll(WaveService._wave, WaveService._inWave)
+    WaveService.ServerWaveUpdated:Fire(WaveService._wave, WaveService._inWave)
 
     task.spawn(function()
         local EnemyService = Knit.GetService("EnemyService")
         local EconomyService = Knit.GetService("EconomyService")
-        local roster = server:_getWaveRoster(server._wave)
+        local roster = WaveService:_getWaveRoster(WaveService._wave)
         
         for _, enemyType in ipairs(roster) do
             if EconomyService._isGameOver then break end
@@ -69,11 +68,11 @@ function WaveService.Client.RequestStartWave(self: any, player: Player): boolean
 
         if EconomyService._isGameOver then return end
 
-        server._inWave = false
-        self.WaveUpdated:FireAll(server._wave, server._inWave)
-        server.ServerWaveUpdated:Fire(server._wave, server._inWave)
+        WaveService._inWave = false
+        WaveService.Client.WaveUpdated:FireAll(WaveService._wave, WaveService._inWave)
+        WaveService.ServerWaveUpdated:Fire(WaveService._wave, WaveService._inWave)
 
-        if server._wave >= MAX_WAVES then
+        if WaveService._wave >= MAX_WAVES then
             EconomyService.TriggerGameOver(EconomyService, true)
         end
     end)
@@ -81,9 +80,8 @@ function WaveService.Client.RequestStartWave(self: any, player: Player): boolean
     return true
 end
 
-function WaveService.Client.GetWaveState(self: any, player: Player): (number, boolean)
-    local server: WaveService = self.Server
-    return server._wave, server._inWave
+function WaveService.Client.GetWaveState(_client: typeof(WaveService.Client), player: Player): (number, boolean)
+    return WaveService._wave, WaveService._inWave
 end
 
 function WaveService.KnitStart(self: WaveService) end

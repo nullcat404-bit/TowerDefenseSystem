@@ -62,9 +62,8 @@ end
 
 function EconomyService.KnitStart(self: EconomyService) end
 
-function EconomyService.Client.GetStats(self: any, player: Player): (number, number)
-    local server: EconomyService = self.Server
-    return server._cash, server._health
+function EconomyService.Client.GetStats(_client: typeof(EconomyService.Client), player: Player): (number, number)
+    return EconomyService._cash, EconomyService._health
 end
 
 Knit.CreateService(EconomyService)

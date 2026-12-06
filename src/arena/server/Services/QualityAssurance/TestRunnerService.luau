@@ -3,6 +3,9 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local RunService = game:GetService("RunService")
 local Knit = require(ReplicatedStorage.Packages.Knit)
 
+-- Cada archivo .spec devuelve una función que ejecuta sus pruebas y regresa aprobadas y fallidas.
+type SpecRunner = () -> (number, number)
+
 local TestRunnerService = Knit.CreateService {
     Name = "TestRunnerService",
     Client = {},
@@ -23,7 +26,7 @@ function TestRunnerService:RunAllTests()
 
     for _, specModule in ipairs(classesFolder:GetChildren()) do
         if specModule:IsA("ModuleScript") and specModule.Name:match("%.spec$") then
-            local runSpec = require(specModule) :: any
+            local runSpec = require(specModule) :: SpecRunner
             if type(runSpec) == "function" then
                 local pass, fail = runSpec()
                 totalPassed += (pass or 0)

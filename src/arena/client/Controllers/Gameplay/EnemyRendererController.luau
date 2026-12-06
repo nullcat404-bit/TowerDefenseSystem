@@ -12,6 +12,13 @@ type LocalEnemy = {
     HeightOffset: number,
 }
 
+-- Estado que EnemyService envía en EnemiesSync por cada enemigo vivo.
+type EnemySyncData = {
+    Dist: number,
+    Speed: number,
+    HP: number,
+}
+
 local EnemyRendererController = {
     Name = "EnemyRendererController",
     _localEnemies = {} :: {[string]: LocalEnemy},
@@ -105,7 +112,7 @@ function EnemyRendererController:KnitStart()
         end
     end)
 
-    EnemyService.EnemiesSync:Connect(function(syncPacket: {[string]: any})
+    EnemyService.EnemiesSync:Connect(function(syncPacket: {[string]: EnemySyncData})
         for id, data in pairs(syncPacket) do
             local le = self._localEnemies[id]
             if le then

@@ -7,6 +7,14 @@ local Knit = require(ReplicatedStorage.Packages.Knit)
 local GameConfig = require(ReplicatedStorage.Config.GameConfig)
 local TowerClass = require(ReplicatedStorage.Classes.Tower)
 type Tower = TowerClass.Tower
+type TargetPriority = TowerClass.TargetPriority
+
+local SELECTABLE_PRIORITIES: {[string]: TargetPriority} = {
+    First = "First",
+    Last = "Last",
+    Strongest = "Strongest",
+    Weakest = "Weakest",
+}
 
 local TowerService = {
     Name = "TowerService",
@@ -78,12 +86,7 @@ function TowerService._combatLoop(self: TowerService, currentTime: number)
             
             local projType = "Arrow"
             if tower.TowerType == "Mage" or tower.TowerType == "Cannon" then projType = "Fireball" end
-                        local originPos = tower.CFrame.Position + Vector3.new(0, 3, 0)
-            if tower.Instance then
-                local bbCF, bbSz = tower.Instance:GetBoundingBox()
-                originPos = bbCF.Position + Vector3.new(0, bbSz.Y * 0.25, 0)
-            end
-                        local originPos = tower.CFrame.Position + Vector3.new(0, 3, 0)
+            local originPos = tower.CFrame.Position + Vector3.new(0, 3, 0)
             if tower.Instance and tower.Instance.PrimaryPart then
                 originPos = tower.Instance.PrimaryPart.Position + Vector3.new(0, 1.5, 0)
             end
@@ -115,12 +118,11 @@ function TowerService.KnitStart(self: TowerService)
     end)
 end
 
-function TowerService.Client.RequestPlaceTower(self: any, player: Player, towerType: string, cframe: CFrame): (boolean, string?)
-    local server: TowerService = self.Server
+function TowerService.Client.RequestPlaceTower(_client: typeof(TowerService.Client), player: Player, towerType: string, cframe: CFrame): (boolean, string?)
     local cfg = GameConfig.Towers[towerType]
     if not cfg then return false, "Torre inválida" end
 
-    local isAuthorized, errReason = server:_validatePlacementAuthorized(player, cframe)
+    local isAuthorized, errReason = TowerService:_validatePlacementAuthorized(player, cframe)
     if not isAuthorized then return false, errReason end
 
     local EconomyService = Knit.GetService("EconomyService")
@@ -141,27 +143,25 @@ function TowerService.Client.RequestPlaceTower(self: any, player: Player, towerT
         tower.Instance = model
     end
 
-    server._towers[id] = tower
-    self.TowerPlaced:FireAll(id, towerType, cframe)
+    TowerService._towers[id] = tower
+    TowerService.Client.TowerPlaced:FireAll(id, towerType, cframe)
     return true, nil
 end
 
-function TowerService.Client.RequestChangePriority(self: any, player: Player, towerId: string, newPriority: string): boolean
-    local server: TowerService = self.Server
-    local tower = server._towers[towerId]
+function TowerService.Client.RequestChangePriority(_client: typeof(TowerService.Client), player: Player, towerId: string, newPriority: string): boolean
+    local tower = TowerService._towers[towerId]
     if not tower or tower.Priority == "None" then return false end
 
-    local validPriorities = {First = true, Last = true, Strongest = true, Weakest = true}
-    if not validPriorities[newPriority] then return false end
+    local priority: TargetPriority? = SELECTABLE_PRIORITIES[newPriority]
+    if priority == nil then return false end
 
-    tower.Priority = newPriority :: any
-    self.PriorityChanged:FireAll(towerId, newPriority)
+    tower.Priority = priority
+    TowerService.Client.PriorityChanged:FireAll(towerId, priority)
     return true
 end
 
-function TowerService.Client.RequestUpgradeTower(self: any, player: Player, towerId: string): boolean
-    local server: TowerService = self.Server
-    local tower = server._towers[towerId]
+function TowerService.Client.RequestUpgradeTower(_client: typeof(TowerService.Client), player: Player, towerId: string): boolean
+    local tower = TowerService._towers[towerId]
     if not tower then return false end
 
     local cfg = GameConfig.Towers[tower.TowerType]
@@ -171,21 +171,20 @@ function TowerService.Client.RequestUpgradeTower(self: any, player: Player, towe
     if not EconomyService:SpendCash(cost) then return false end
 
     tower:Upgrade(cost, cfg.DamageMultiplier, cfg.RangeMultiplier)
-    self.TowerUpdated:FireAll(towerId, tower.Level, tower.Damage, tower.Range)
+    TowerService.Client.TowerUpdated:FireAll(towerId, tower.Level, tower.Damage, tower.Range)
     return true
 end
 
-function TowerService.Client.RequestSellTower(self: any, player: Player, towerId: string): boolean
-    local server: TowerService = self.Server
-    local tower = server._towers[towerId]
+function TowerService.Client.RequestSellTower(_client: typeof(TowerService.Client), player: Player, towerId: string): boolean
+    local tower = TowerService._towers[towerId]
     if not tower then return false end
 
     local EconomyService = Knit.GetService("EconomyService")
     EconomyService:AddCash(tower:GetSellValue())
 
     if tower.Instance then tower.Instance:Destroy() end
-    server._towers[towerId] = nil
-    self.TowerRemoved:FireAll(towerId)
+    TowerService._towers[towerId] = nil
+    TowerService.Client.TowerRemoved:FireAll(towerId)
     return true
 end
 

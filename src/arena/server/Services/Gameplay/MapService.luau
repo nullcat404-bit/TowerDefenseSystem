@@ -4,6 +4,9 @@ local ServerStorage = game:GetService("ServerStorage")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local Knit = require(ReplicatedStorage.Packages.Knit)
 
+-- Mismo tipo que Roblox declara para TeleportData en GetJoinData.
+type TeleportData = boolean | buffer | number | string | {[number]: TeleportData} | {[string]: TeleportData}
+
 local MapService = Knit.CreateService {
     Name = "MapService",
     Client = {},
@@ -43,10 +46,12 @@ function MapService:KnitStart()
     
     local function onPlayerJoined(player: Player)
         local joinData = player:GetJoinData()
-        if joinData and joinData.TeleportData and type(joinData.TeleportData) == "table" then
-            local tData = joinData.TeleportData :: any
-            if tData.MapName then
-                selectedMap = tData.MapName
+        local teleportData = joinData.TeleportData
+        if type(teleportData) == "table" then
+            -- MatchmakingService envía un diccionario con MapName al teletransportar.
+            local mapName = (teleportData :: {[string]: TeleportData}).MapName
+            if type(mapName) == "string" then
+                selectedMap = mapName
             end
         end
         if not self._activeMap then
